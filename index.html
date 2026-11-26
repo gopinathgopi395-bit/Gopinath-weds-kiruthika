@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gopinath ♥ Kiruthika | திருமண அழைப்பிதழ்</title>
+
+<!-- WhatsApp / Facebook / Social Media Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gopinath-kiruthika.netlify.app/">
+    <meta property="og:title" content="Gopinath ♥-Weds-♥ Kiruthika">
+    <meta property="og:description" content="| ♥ 20 January 2027 • Pudukkottai ♥ |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| ♥ 28 January 2027 • Chennai ♥ |">
+    <meta property="og:image" content="https://gopinath-kiruthika.netlify.app/preview.jpg">
+    <meta property="og:image:secure_url" content="https://gopinath-kiruthika.netlify.app/preview.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- WhatsApp / Twitter Large Image Preview -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gopinath ♥-Weds-♥ Kiruthika">
+    <meta name="twitter:description" content="| ♥ 20 January 2027 • Pudukkottai ♥ |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| ♥ 28 January 2027 • Chennai ♥ |">
+    <meta name="twitter:image" content="https://gopinath-kiruthika.netlify.app/preview.jpg">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kavivanar&family=Mea+Culpa&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Noto+Serif+Tamil:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --maroon: #6B1D1D;
+            --gold: #D4AF37;
+            --cream: #FFFDF7;
+            --text-dark: #2C1810;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #4A1010;
+            background-image: radial-gradient(#d4af37 0.75px, transparent 0.75px), radial-gradient(#d4af37 0.75px, #4A1010 0.75px);
+            background-size: 30px 30px;
+            background-position: 0 0, 15px 15px;
+            font-family: 'Poppins', 'Noto Serif Tamil', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* --- WELCOME CURTAIN OVERLAY (Compact Mobile-Safe Box) --- */
+        #welcomeOverlay {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: linear-gradient(135deg, #4A1010, var(--maroon), #380B0B);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 16px;
+            color: var(--cream);
+            overflow-y: auto;
+            transition: opacity 3s ease, visibility 3s ease;
+        }
+        #welcomeOverlay.hidden {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+        .welcome-box {
+            border: 2px solid var(--gold);
+            border-radius: 18px;
+            padding: 22px 16px;
+            max-width: 360px;
+            width: 92%;
+            margin: auto;
+            background: rgba(0, 0, 0, 0.25);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.45);
+            opacity: 0;
+            animation: slowAppear 3s ease-out forwards;
+        }
+        .welcome-om {
+            font-size: 1.6rem;
+            color: var(--gold);
+            margin-bottom: 6px;
+        }
+        .welcome-ta {
+            font-family: 'Noto Serif Tamil', serif;
+            font-size: 1.05rem;
+            color: #f8e5b0;
+            margin-bottom: 4px;
+        }
+        .welcome-names {
+            font-family: 'Cinzel Decorative', cursive;
+            font-size: 1.55rem;
+            color: #e99b0be7;
+            margin: 10px 0;
+            font-weight: 400;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+        .welcome-heart-img {
+            width: 40px;
+            height: 40px;
+            object-fit: contain;
+            border-radius: 50%;
+            animation: heartbeat 1.6s ease-in-out infinite;
+        }
+        .open-invite-btn {
+            margin-top: 14px;
+            padding: 10px 18px;
+            max-width: 100%;
+            background: linear-gradient(135deg, var(--gold), #f3d06b);
+            color: #2C1810;
+            border: none;
+            border-radius: 50px;
+            font-family: 'Poppins', 'Noto Serif Tamil', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.45);
+            animation: pulseRing 2s infinite;
+            transition: transform 0.2s ease;
+        }
+        .open-invite-btn:hover {
+            transform: scale(1.04);
+        }
+        .btn-prefix-img {
+            width: 58px;
+            height: 58px;
+            object-fit: contain;
+            border-radius: 10px;
+            flex-shrink: 0;
+        }
+
+        /* --- KEYFRAME ANIMATIONS --- */
+        @keyframes slowAppear {
+            0% { opacity: 0; transform: scale(0.94) translateY(15px); }
+            100% { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        @keyframes fadeInScale {
+            0% { opacity: 0; transform: scale(0.95); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+        @keyframes slideDownFade {
+            0% { opacity: 0; transform: translateY(-20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes floatGlow {
+            0%, 100% { transform: translateY(0px); filter: drop-shadow(0 0 6px rgba(212, 175, 55, 0.5)); }
+            50% { transform: translateY(-6px); filter: drop-shadow(0 0 14px rgba(212, 175, 55, 0.9)); }
+        }
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            15% { transform: scale(1.22); }
+            30% { transform: scale(1); }
+            45% { transform: scale(1.14); }
+            60% { transform: scale(1); }
+        }
+        @keyframes shimmerGold {
+            0% { background-position: -200% center; }
+            100% { background-position: 200% center; }
+        }
+        @keyframes pulseRing {
+            0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7); }
+            70% { box-shadow: 0 0 0 12px rgba(212, 175, 55, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+        }
+
+        /* --- FLOATING MUSIC BUTTON --- */
+        .music-btn {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            z-index: 10000;
+            background: var(--maroon);
+            color: var(--gold);
+            border: 2px solid var(--gold);
+            border-radius: 50px;
+            padding: 10px 18px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+            transition: transform 0.25s ease, background 0.25s ease;
+        }
+        .music-btn:hover {
+            transform: scale(1.06);
+            background: #4A1010;
+        }
+        .music-btn.playing {
+            animation: pulseRing 2s infinite;
+        }
+
+        /* --- FLOATING DOWNLOAD CARD BUTTON (2nd Webpage Only) --- */
+        .download-btn {
+            position: fixed;
+            bottom: 22px;
+            left: 22px;
+            z-index: 10000;
+            background: var(--maroon);
+            color: var(--gold);
+            border: 2px solid var(--gold);
+            border-radius: 50px;
+            padding: 10px 18px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+            transition: transform 0.25s ease, background 0.25s ease;
+        }
+        .download-btn:hover {
+            transform: scale(1.06);
+            background: #4A1010;
+        }
+        .download-btn.show-btn {
+            display: flex;
+        }
+        .download-svg-icon {
+            width: 18px;
+            height: 18px;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 2.3;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            flex-shrink: 0;
+        }
+
+        /* --- SCROLL REVEAL BASE CLASS --- */
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(35px);
+            transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal-on-scroll.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- MAIN CONTAINER (Slow 3s Reveal After Welcome Curtain) --- */
+        .container {
+            max-width: 650px;
+            margin: 20px auto;
+            background: var(--cream);
+            border: 3px solid var(--gold);
+            border-radius: 16px;
+            box-shadow: 0 15px 35px rgba(107, 29, 29, 0.15);
+            overflow: hidden;
+            position: relative;
+            opacity: 0;
+            transform: scale(0.96);
+            transition: opacity 3s ease, transform 3s ease;
+        }
+        .container.show-slowly {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        /* --- HEADER BANNER --- */
+        .top-banner {
+            background: linear-gradient(135deg, var(--maroon), #4A1010);
+            color: var(--cream);
+            text-align: center;
+            padding: 40px 20px 30px;
+            border-bottom: 4px solid var(--gold);
+        }
+        .auspicious {
+            font-family: 'Noto Serif Tamil', serif;
+            color: var(--gold);
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            animation: slideDownFade 0.8s ease-out forwards;
+        }
+        .Vinayagar {
+            margin: 8px auto 14px;
+            animation: floatGlow 3.5s ease-in-out infinite;
+        }
+        .Vinayagar img {
+            width: 100px;
+            height: 192px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 2px solid var(--gold);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+        }
+        .sub-title-ta {
+            font-family: 'Noto Serif Tamil', serif;
+            font-size: 1.2rem;
+            color: #f8e5b0;
+            margin-bottom: 4px;
+            animation: slideDownFade 1s ease-out forwards;
+        }
+        .sub-title-en {
+            font-size: 0.9rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 18px;
+            animation: slideDownFade 1.1s ease-out forwards;
+        }
+        .sub-title-ku {
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            color: var(--gold);
+            font-family: 'Noto Serif Tamil', serif;
+            margin-top: 12px;
+            animation: slideDownFade 1.2s ease-out forwards;
+        }
+        .couple-names {
+            font-family: 'Cinzel Decorative', cursive;
+            font-size: 2.2rem;
+            background: linear-gradient(90deg, #ffffff 0%, #f8e5b0 40%, #d4af37 50%, #ffffff 60%, #ffffff 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.15);
+            margin: 10px 0;
+            animation: shimmerGold 5s linear infinite;
+        }
+        .heart {
+            display: inline-block;
+            color: #ff6b6b;
+            -webkit-text-fill-color: #ff6b6b;
+            font-size: 1.8rem;
+            animation: heartbeat 1.6s ease-in-out infinite;
+        }
+
+        /* --- COUPLE PHOTO FRAMES --- */
+        .photo-frame {
+            padding: 20px 20px 10px;
+            text-align: center;
+        }
+        .photo-frame img {
+            width: 100%;
+            max-width: 420px;
+            border-radius: 12px;
+            border: 4px solid var(--gold);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+            transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.5s ease;
+        }
+        .photo-frame img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 14px 28px rgba(107, 29, 29, 0.22);
+        }
+
+        /* --- COUNTDOWN BOX --- */
+        .countdown-box {
+            text-align: center;
+            padding: 16px 20px;
+            margin: 15px 20px;
+            background: #fdf6e7;
+            border: 1.5px dashed var(--gold);
+            border-radius: 12px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .countdown-box:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(212, 175, 55, 0.2);
+        }
+        .countdown-title {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--maroon);
+            font-weight: 600;
+        }
+        #timer {
+            font-size: 1.45rem;
+            font-weight: 700;
+            color: var(--maroon);
+            margin-top: 5px;
+            letter-spacing: 0.5px;
+        }
+
+        /* --- EVENTS & CARDS --- */
+        .events-section {
+            padding: 15px 20px 25px;
+        }
+        .event-card {
+            background: #FFFFFF;
+            border: 1px solid #ead8b1;
+            border-left: 5px solid var(--maroon);
+            border-radius: 12px;
+            padding: 20px;
+            margin: 18px 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-left-color 0.35s ease;
+        }
+        .event-card:hover {
+            transform: translateY(-5px);
+            border-left-color: var(--gold);
+            box-shadow: 0 12px 24px rgba(107, 29, 29, 0.12);
+        }
+        .event-ta {
+            font-family: 'Noto Serif Tamil', serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--maroon);
+        }
+        .event-en {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: #8c6239;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #f0e6d2;
+            padding-bottom: 8px;
+        }
+        .event-detail {
+            font-size: 0.95rem;
+            margin-bottom: 6px;
+        }
+        .event-detail strong {
+            color: var(--maroon);
+        }
+        .venue-box {
+            background: #faf5eb;
+            padding: 12px 14px;
+            border-radius: 8px;
+            margin-top: 10px;
+            font-size: 0.9rem;
+        }
+        .map-btn {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 9px 18px;
+            background: var(--maroon);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            box-shadow: 0 4px 10px rgba(107, 29, 29, 0.25);
+            transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+        }
+        .map-btn:hover {
+            background: #8a2525;
+            transform: translateY(-2px) scale(1.03);
+            box-shadow: 0 6px 16px rgba(212, 175, 55, 0.45);
+        }
+
+        /* --- FOOTER --- */
+        .footer {
+            background: var(--maroon);
+            color: var(--cream);
+            text-align: center;
+            padding: 24px 20px 30px;
+            font-size: 0.9rem;
+            border-top: 3px solid var(--gold);
+        }
+        .footer-blessing {
+            font-size: 0.65rem;
+            line-height: 1.8;
+            margin-top: 15px;
+            color: #f8e5b0;
+        }
+
+        @media (max-width: 480px) {
+            .couple-names { font-size: 1.65rem; }
+            .container { margin: 10px; }
+            .welcome-box { padding: 18px 14px; width: 92%; max-width: 340px; }
+            .welcome-names { font-size: 1.35rem; margin: 8px 0; }
+            .open-invite-btn { padding: 8px 14px; font-size: 0.8rem; gap: 8px; }
+            .btn-prefix-img { width: 46px; height: 46px; }
+            .music-btn { bottom: 15px; right: 15px; padding: 8px 14px; font-size: 0.8rem; }
+            .download-btn { bottom: 15px; left: 15px; padding: 8px 14px; font-size: 0.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Welcome Curtain Overlay (Slow 3s Appear & Transition) -->
+<div id="welcomeOverlay">
+    <div class="welcome-box">
+        <div class="welcome-om">உ</div>
+        <div class="welcome-ta">மங்கல மணவிழா அழைப்பு</div>
+        <div class="welcome-names">
+            <span>கோபிநாத்</span>
+            <img src="heart-icon.png" alt="♥" class="welcome-heart-img">
+            <span>கிருத்திகா</span>
+        </div>
+        <p style="font-size: 0.85rem; color: #f8e5b0;">20 &amp; 28 January 2027</p>
+        <button class="open-invite-btn" onclick="openInvitation()">
+            <img src="invite-icon.png" alt="" class="btn-prefix-img">
+            <span>Open Invitation / அழைப்பிதழைத் திறக்கவும்</span>
+        </button>
+    </div>
+</div>
+
+<!-- Welcome Curtain Background Audio (Auto-plays immediately on entry; falls back to song.mp3 if welcome.mp3 is absent) -->
+<audio id="welcomeMusic" autoplay loop preload="auto" playsinline>
+    <source src="welcome.mp3" type="audio/mpeg">
+    <source src="welcome.mp3.mpeg" type="audio/mpeg">
+    <source src="song.mp3" type="audio/mpeg">
+    <source src="song.mp3.mpeg" type="audio/mpeg">
+</audio>
+
+<!-- Main Invitation Background Song (Auto-plays immediately when Open Invitation button is clicked) -->
+<audio id="bgMusic" loop preload="auto" playsinline>
+    <source src="song.mp3" type="audio/mpeg">
+    <source src="song.mp3.mpeg" type="audio/mpeg">
+    <source src="song.mpeg" type="audio/mpeg">
+</audio>
+
+<!-- Floating Music Control Button -->
+<button id="musicToggle" class="music-btn" onclick="toggleMusic(event)">
+    <span id="musicIcon">🎵</span> <span id="musicText">Play Music</span>
+</button>
+
+<!-- Floating Download Invitation Card Button (2nd Webpage Only) -->
+<button id="downloadCardBtn" class="download-btn" onclick="downloadInvitationCard(event)">
+    <svg class="download-svg-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+        <polyline points="7 10 12 15 17 10"></polyline>
+        <line x1="12" y1="15" x2="12" y2="3"></line>
+    </svg>
+    <span>Download Card</span>
+</button>
+
+<!-- Hidden preloader image for instant synchronous download -->
+<img id="preloadCardImg" src="invitation-card.jpg" alt="" style="display:none;">
+
+<div class="container" id="mainContainer">
+    <!-- Header -->
+    <div class="top-banner">
+        <div class="auspicious">ॐ</div>
+
+        <div class="Vinayagar">
+            <img src="Vinayagar.jpg" alt="Lord Vinayagar">
+        </div>
+
+        <div class="sub-title-ta">திருமண நன்னாள் அழைப்பிதழ்</div>
+        <div class="sub-title-en">Wedding Invitation</div>
+        <div class="couple-names">GOPINATH <span class="heart">♥</span> KIRUTHIKA</div>
+        <div class="sub-title-ku">(குறள்: 1122) <br>உடம்பொடு உயிரிடை என்னமற் றன்ன<br>மடந்தையொடு எம்மிடை நட்பு.</div>
+    </div>
+
+    <!-- Couple Image 1 -->
+    <div class="photo-frame reveal-on-scroll">
+        <img src="couple.jpg" alt="Gopinath and Kiruthika">
+    </div>
+
+    <!-- Live Countdown -->
+    <div class="countdown-box reveal-on-scroll">
+        <div class="countdown-title">Muhurtham Countdown / திருமண முகூர்த்தம்</div>
+        <div id="timer">Loading...</div>
+    </div>
+
+    <!-- Events Section -->
+    <div class="events-section">
+
+        <!-- Event 1 -->
+        <div class="event-card reveal-on-scroll">
+            <div class="event-ta">பந்தக்கால் நடுதல்</div>
+            <div class="event-en">Pandhakaal Ceremony</div>
+            <div class="event-detail"><strong>Date:</strong> 18 January 2027 | Monday</div>
+            <div class="event-detail"><strong>Time:</strong> காலை 4:30 மணி முதல் 6:00 மணி வரை (4:30 AM – 6:00 AM)</div>
+            <div class="venue-box">
+                <strong>Venue / இடம்:</strong> Maduravoyal Home (மதுரவாயல் இல்லம்)
+            </div>
+        </div>
+
+        <!-- Couple Image 2 -->
+        <div class="photo-frame reveal-on-scroll">
+            <img src="couple1.jpg" alt="Gopinath and Kiruthika">
+        </div>
+
+        <!-- Event 2 -->
+        <div class="event-card reveal-on-scroll">
+            <div class="event-ta">மாப்பிள்ளை வரவேற்பு மற்றும் நிச்சயதார்த்தம்</div>
+            <div class="event-en">Groom Welcome & Engagement</div>
+            <div class="event-detail"><strong>Date:</strong> 19 January 2027 | Tuesday</div>
+            <div class="event-detail"><strong>Time:</strong> மாலை 6:00 மணி முதல் (6:00 PM Onwards)</div>
+            <div class="venue-box">
+                <strong>Venue / இடம்:</strong> Sathyam Marriage Hall, Thirumayam – Kulipirai – Ponnamaravathi Road, Thuthur, Pudukkottai – 622407
+                <br>
+                <a class="map-btn" href="https://maps.google.com/?q=Sathyam+Marriage+Hall+Ponnamaravathi+Pudukkottai" target="_blank">╰┈➤ View Location Map</a>
+            </div>
+        </div>
+
+        <!-- Couple Image 3 -->
+        <div class="photo-frame reveal-on-scroll">
+            <img src="couple2.jpg" alt="Gopinath and Kiruthika">
+        </div>
+
+        <!-- Event 3 -->
+        <div class="event-card reveal-on-scroll">
+            <div class="event-ta">திருமணம் (முகூர்த்தம்)</div>
+            <div class="event-en">Wedding Muhurtham</div>
+            <div class="event-detail"><strong>Date:</strong> 20 January 2027 | Wednesday</div>
+            <div class="event-detail"><strong>Time:</strong> காலை 9:00 மணி முதல் 10:30 மணி வரை (9:00 AM – 10:30 AM)</div>
+            <div class="venue-box">
+                <strong>Venue / இடம்:</strong> Sathyam Marriage Hall, Thirumayam – Kulipirai – Ponnamaravathi Road, Thuthur, Pudukkottai – 622407
+                <br>
+                <a class="map-btn" href="https://maps.google.com/?q=Sathyam+Marriage+Hall+Ponnamaravathi+Pudukkottai" target="_blank">╰┈➤ View Location Map</a>
+            </div>
+        </div>
+
+        <!-- Couple Image 4 -->
+        <div class="photo-frame reveal-on-scroll">
+            <img src="couple3.jpg" alt="Gopinath and Kiruthika">
+        </div>
+
+        <!-- Event 4 -->
+        <div class="event-card reveal-on-scroll">
+            <div class="event-ta">திருமண வரவேற்பு</div>
+            <div class="event-en">Wedding Reception</div>
+            <div class="event-detail"><strong>Date:</strong> 28 January 2027 | Thursday</div>
+            <div class="event-detail"><strong>Time:</strong> மாலை 6:00 மணி முதல் (6:00 PM Onwards)</div>
+            <div class="venue-box">
+                <strong>Venue / இடம்:</strong> R.R Mahal, 247/B, Alapakkam Main Road, Gangai Amman Nagar, Maduravoyal, Chennai – 600095
+                <br>
+                <a class="map-btn" href="https://maps.google.com/?q=RR+Mahal+Alapakkam+Main+Road+Maduravoyal+Chennai" target="_blank">╰┈➤ View Location Map</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer reveal-on-scroll">
+        <div class="photo-frame reveal-on-scroll">
+            <img src="couple4.jpg" alt="Gopinath and Kiruthika">
+        </div>
+        <div class="footer-blessing">
+            ꧁மங்கல வாத்தியம் முழங்க, மனங்கள் இணைய,꧂<br>
+            ꧁எங்கள் இல்லத்து விழாவிற்கு வருகை தரும்꧂<br>
+            ꧁அன்பு உள்ளங்களை இருகரம் கூப்பி வரவேற்கிறோம்!꧂<br>
+            🌸༺♡༻🌸<br><br>
+            ♡ In this sweet moment of our lives, ♡<br>
+            ♡ Your blessings and love are our greatest strength. ♡<br>
+            ♡ We welcome you with heartfelt love! ♡<br>♥<br><br>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Prevent browser from automatically remembering old scroll positions on close/reopen
+    if ("scrollRestoration" in history) {
+        history.scrollRestoration = "manual";
+    }
+
+    // 1. Two-Stage Background Music & Scroll Position Control
+    const welcomeMusic = document.getElementById("welcomeMusic");
+    const bgMusic = document.getElementById("bgMusic");
+    const musicBtn = document.getElementById("musicToggle");
+    const musicIcon = document.getElementById("musicIcon");
+    const musicText = document.getElementById("musicText");
+    const welcomeOverlay = document.getElementById("welcomeOverlay");
+    const mainContainer = document.getElementById("mainContainer");
+
+    let userManuallyPaused = false;
+    let isInvitationOpened = false;
+
+    function updateMusicUI(isPlaying) {
+        if (isPlaying) {
+            musicIcon.textContent = "🎶";
+            musicText.textContent = "Pause Music";
+            musicBtn.classList.add("playing");
+        } else {
+            musicIcon.textContent = "🔇";
+            musicText.textContent = "Play Music";
+            musicBtn.classList.remove("playing");
+        }
+    }
+
+    // Automatically start welcome.mp3 on the Welcome Curtain
+    function startWelcomeAudio() {
+        if (isInvitationOpened || userManuallyPaused) return;
+
+        welcomeMusic.muted = false;
+        welcomeMusic.volume = 1.0;
+        welcomeMusic.play().then(() => {
+            updateMusicUI(true);
+            cleanupWelcomeUnmuteListeners();
+        }).catch(() => {
+            welcomeMusic.muted = true;
+            welcomeMusic.play().catch(() => {});
+        });
+    }
+
+    function unmuteWelcomeOnInteraction() {
+        if (isInvitationOpened || userManuallyPaused) return;
+        welcomeMusic.muted = false;
+        welcomeMusic.volume = 1.0;
+        welcomeMusic.play().then(() => {
+            updateMusicUI(true);
+            cleanupWelcomeUnmuteListeners();
+        }).catch(() => {});
+    }
+
+    function cleanupWelcomeUnmuteListeners() {
+        document.removeEventListener("touchstart", unmuteWelcomeOnInteraction);
+        document.removeEventListener("touchend", unmuteWelcomeOnInteraction);
+        document.removeEventListener("pointerdown", unmuteWelcomeOnInteraction);
+        document.removeEventListener("click", unmuteWelcomeOnInteraction);
+        document.removeEventListener("mousemove", unmuteWelcomeOnInteraction);
+        document.removeEventListener("keydown", unmuteWelcomeOnInteraction);
+    }
+
+    document.addEventListener("touchstart", unmuteWelcomeOnInteraction, { passive: true });
+    document.addEventListener("touchend", unmuteWelcomeOnInteraction, { passive: true });
+    document.addEventListener("pointerdown", unmuteWelcomeOnInteraction, { passive: true });
+    document.addEventListener("click", unmuteWelcomeOnInteraction);
+    document.addEventListener("mousemove", unmuteWelcomeOnInteraction, { passive: true });
+    document.addEventListener("keydown", unmuteWelcomeOnInteraction);
+
+    // Button Click: Stop welcome.mp3, smoothly transition in 3s, and automatically play song.mp3
+    function openInvitation() {
+        isInvitationOpened = true;
+        userManuallyPaused = false;
+        cleanupWelcomeUnmuteListeners();
+        window.scrollTo({ top: 0, behavior: "instant" });
+
+        // Stop welcome curtain audio immediately
+        welcomeMusic.pause();
+        welcomeMusic.currentTime = 0;
+
+        // Slowly fade out curtain & slowly reveal main invitation over 3 seconds
+        welcomeOverlay.classList.add("hidden");
+        mainContainer.classList.add("show-slowly");
+        document.getElementById("downloadCardBtn").classList.add("show-btn");
+
+        // Start main invitation song (song.mp3) automatically from 0:00
+        bgMusic.muted = false;
+        bgMusic.volume = 1.0;
+        bgMusic.currentTime = 0;
+        sessionStorage.removeItem("returningFromMap");
+        sessionStorage.removeItem("weddingSongTime");
+        sessionStorage.removeItem("weddingScrollY");
+
+        bgMusic.play().then(() => {
+            updateMusicUI(true);
+        }).catch(() => {
+            updateMusicUI(false);
+        });
+    }
+
+    // Try starting immediately as soon as DOM parses
+    startWelcomeAudio();
+
+    // On page load: restore scroll + audio ONLY if returning from Map; otherwise show Welcome Curtain
+    window.addEventListener("load", () => {
+        bgMusic.load();
+
+        const fromMap = sessionStorage.getItem("returningFromMap");
+        const savedTime = parseFloat(sessionStorage.getItem("weddingSongTime"));
+        const savedScrollY = parseFloat(sessionStorage.getItem("weddingScrollY"));
+
+        if (fromMap === "true") {
+            isInvitationOpened = true;
+            welcomeOverlay.style.display = "none";
+            mainContainer.style.transition = "none";
+            mainContainer.classList.add("show-slowly");
+            document.getElementById("downloadCardBtn").classList.add("show-btn");
+
+            if (!isNaN(savedScrollY)) {
+                window.scrollTo({ top: savedScrollY, behavior: "instant" });
+            }
+            if (!isNaN(savedTime) && savedTime > 0) {
+                bgMusic.currentTime = savedTime;
+            }
+            sessionStorage.removeItem("returningFromMap");
+            bgMusic.muted = false;
+            bgMusic.play().then(() => updateMusicUI(true)).catch(() => updateMusicUI(false));
+        } else {
+            window.scrollTo({ top: 0, behavior: "instant" });
+            bgMusic.currentTime = 0;
+            sessionStorage.removeItem("weddingSongTime");
+            sessionStorage.removeItem("weddingScrollY");
+            startWelcomeAudio();
+        }
+    });
+
+    // Save exact scroll position & song timestamp ONLY when clicking "View Location Map"
+    document.querySelectorAll(".map-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+            sessionStorage.setItem("returningFromMap", "true");
+            sessionStorage.setItem("weddingSongTime", bgMusic.currentTime);
+            sessionStorage.setItem("weddingScrollY", window.scrollY);
+        });
+    });
+
+    function toggleMusic(event) {
+        if (event) event.stopPropagation();
+        const activeAudio = isInvitationOpened ? bgMusic : welcomeMusic;
+        activeAudio.muted = false;
+        activeAudio.volume = 1.0;
+        if (activeAudio.paused) {
+            userManuallyPaused = false;
+            activeAudio.play().then(() => updateMusicUI(true)).catch(() => {});
+        } else {
+            userManuallyPaused = true;
+            activeAudio.pause();
+            updateMusicUI(false);
+        }
+    }
+
+    // Pre-cache invitation-card.jpg as a standard JPEG Blob + binary Blob for all browsers
+    let preloadedJpegBlob = null;
+    let preloadedCardBlobUrl = null;
+    fetch("invitation-card.jpg")
+        .then(res => res.ok ? res.blob() : null)
+        .then(blob => {
+            if (blob) {
+                preloadedJpegBlob = blob;
+                const binaryBlob = new Blob([blob], { type: "application/octet-stream" });
+                preloadedCardBlobUrl = window.URL.createObjectURL(binaryBlob);
+            }
+        })
+        .catch(() => {});
+
+    function triggerAnchorDownload(href, fileName) {
+        const link = document.createElement("a");
+        link.style.display = "none";
+        link.href = href;
+        link.setAttribute("download", fileName);
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    }
+
+    // Cross-platform Download (Works in Chrome, Desktop, WhatsApp, AND Instagram in-app browser)
+    function downloadInvitationCard(event) {
+        if (event) event.stopPropagation();
+        const fileName = "Gopinath-Kiruthika-Invitation.jpg";
+        const ua = navigator.userAgent || "";
+        const isInstagram = /Instagram/i.test(ua);
+
+        // Instagram's built-in browser blocks blob: downloads; use Web Share API or open direct image to save
+        if (isInstagram) {
+            if (preloadedJpegBlob && navigator.canShare) {
+                const file = new File([preloadedJpegBlob], fileName, { type: "image/jpeg" });
+                if (navigator.canShare({ files: [file] })) {
+                    navigator.share({
+                        files: [file],
+                        title: "Gopinath ♥ Kiruthika Wedding Invitation"
+                    }).catch(() => {
+                        window.location.href = "invitation-card.jpg";
+                    });
+                    return;
+                }
+            }
+            window.location.href = "invitation-card.jpg";
+            return;
+        }
+
+        // Standard Desktop, Android Chrome, and WhatsApp Browser flow
+        if (preloadedCardBlobUrl) {
+            triggerAnchorDownload(preloadedCardBlobUrl, fileName);
+            return;
+        }
+
+        const imgEl = document.getElementById("preloadCardImg");
+        if (imgEl && imgEl.complete && imgEl.naturalWidth > 0) {
+            try {
+                const canvas = document.createElement("canvas");
+                canvas.width = imgEl.naturalWidth;
+                canvas.height = imgEl.naturalHeight;
+                const ctx = canvas.getContext("2d");
+                ctx.drawImage(imgEl, 0, 0);
+                const dataUrl = canvas.toDataURL("image/jpeg", 0.95).replace("image/jpeg", "image/octet-stream");
+                triggerAnchorDownload(dataUrl, fileName);
+                return;
+            } catch (e) {}
+        }
+
+        triggerAnchorDownload("invitation-card.jpg", fileName);
+    }
+
+    // Pause when switching to Google Maps, and restore exact scroll + song position upon return
+    document.addEventListener("visibilitychange", () => {
+        if (document.hidden) {
+            if (sessionStorage.getItem("returningFromMap") === "true") {
+                sessionStorage.setItem("weddingSongTime", bgMusic.currentTime);
+                sessionStorage.setItem("weddingScrollY", window.scrollY);
+            }
+            if (!bgMusic.paused) {
+                bgMusic.pause();
+                updateMusicUI(false);
+            }
+            if (!welcomeMusic.paused) {
+                welcomeMusic.pause();
+            }
+        } else {
+            if (sessionStorage.getItem("returningFromMap") === "true") {
+                const savedTime = parseFloat(sessionStorage.getItem("weddingSongTime"));
+                const savedScrollY = parseFloat(sessionStorage.getItem("weddingScrollY"));
+                if (!isNaN(savedScrollY)) {
+                    window.scrollTo({ top: savedScrollY, behavior: "instant" });
+                }
+                if (!isNaN(savedTime) && savedTime > 0) {
+                    bgMusic.currentTime = savedTime;
+                }
+                sessionStorage.removeItem("returningFromMap");
+                if (!userManuallyPaused) {
+                    bgMusic.muted = false;
+                    bgMusic.play().then(() => updateMusicUI(true)).catch(() => updateMusicUI(false));
+                }
+            }
+        }
+    });
+
+    // 2. Countdown Timer to Muhurtham: Jan 20, 2027 09:15:00
+    const weddingDate = new Date("Jan 20, 2027 09:15:00").getTime();
+
+    const timerInterval = setInterval(function() {
+        const now = new Date().getTime();
+        const distance = weddingDate - now;
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        document.getElementById("timer").innerHTML = days + "d " + hours + "h " + minutes + "m " + seconds + "s ";
+
+        if (distance < 0) {
+            clearInterval(timerInterval);
+            document.getElementById("timer").innerHTML = "Happily Married! ♥";
+        }
+    }, 1000);
+
+    // 3. Smooth Scroll Reveal Observer for each class section
+    const revealElements = document.querySelectorAll('.reveal-on-scroll');
+
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.12
+    });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+</script>
+
+</body>
+</html>
